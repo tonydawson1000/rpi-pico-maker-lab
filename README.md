@@ -1,4 +1,4 @@
-# pico-maker-lab
+# rpi-pico-maker-lab
 
 Raspberry Pi 4 and Pico tinkering: Pi Hut maker advent calendars, MicroPython experiments and small home-lab projects.
 
