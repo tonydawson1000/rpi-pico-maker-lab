@@ -173,3 +173,7 @@ secrets.py
 
 # Claude local-only settings
 .claude/settings.local.json
+
+# Evidence logs (e.g. SD card wipe/health tests) ARE committed: undo the
+# Python template's *.log rule above for this folder only.
+!evidence/*.log
