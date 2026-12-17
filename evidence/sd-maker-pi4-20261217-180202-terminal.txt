@@ -1,0 +1,183 @@
+./scripts/sd-wipe-verify.sh disk4 maker-pi4
+
+================================================================================
+  ABOUT TO DESTROY EVERYTHING ON THIS DISK
+    Disk:       /dev/disk4
+    Size:       31914983424 bytes (31.9 GB)
+    Name:       Built In SDXC Reader
+    Bus:        Secure Digital   internal: true   removable media: true
+    For node:   maker-pi4
+================================================================================
+/dev/disk4 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:     FDisk_partition_scheme                        *31.9 GB    disk4
+   1:             Windows_FAT_32 bootfs                  536.9 MB   disk4s1
+   2:                      Linux                         31.4 GB    disk4s2
+
+Confirmation 1/3. Type the disk ID shown above to continue: disk4
+
+Confirmation 2/3. REMOVE the card (or the reader) now. Waiting up to 180s for disk4 to disappear...
+  disk4 is gone. Now REINSERT the same card. Waiting up to 180s...
+  Same card is back as disk4.
+
+Confirmation 3/3. Type 'WIPE maker-pi4' to erase /dev/disk4: WIPE maker-pi4
+Erasing in 10 seconds. Ctrl-C to stop.
+10 9 8 7 6 5 4 3 2 1
+== Erasing /dev/disk4 as one FAT32 volume (PIWIPE)
+Started erase on disk4
+Unmounting disk
+Creating the partition map
+Waiting for partitions to activate
+Formatting disk4s1 as MS-DOS (FAT32) with name PIWIPE
+Mounting disk
+Finished erase on disk4
+== f3write /Volumes/PIWIPE  (the wipe: ~45-60 min for 32 GB; the Mac is kept awake)
+F3 write 10.0
+Copyright (C) 2010 Digirati Internet LTDA.
+This is free software; see the source for copying conditions.
+
+Free space: 29.70 GB
+Creating file 1.h2w ... OK! Avg: 20.03 MB/s
+	Min: 812.80 KB/s, Max: 23.39 MB/s, 59 samples
+Creating file 2.h2w ... OK! Avg: 20.10 MB/s
+	Min: 15.02 MB/s, Max: 21.57 MB/s, 49 samples
+Creating file 3.h2w ... OK! Avg: 20.37 MB/s
+	Min: 17.28 MB/s, Max: 21.69 MB/s, 49 samples
+Creating file 4.h2w ... OK! Avg: 20.35 MB/s
+	Min: 17.48 MB/s, Max: 21.90 MB/s, 49 samples
+Creating file 5.h2w ... OK! Avg: 20.96 MB/s
+	Min: 19.05 MB/s, Max: 22.02 MB/s, 49 samples
+Creating file 6.h2w ... OK! Avg: 20.95 MB/s
+	Min: 17.81 MB/s, Max: 21.78 MB/s, 48 samples
+Creating file 7.h2w ... OK! Avg: 20.59 MB/s
+	Min: 15.99 MB/s, Max: 22.04 MB/s, 49 samples
+Creating file 8.h2w ... OK! Avg: 20.98 MB/s
+	Min: 18.59 MB/s, Max: 22.13 MB/s, 48 samples
+Creating file 9.h2w ... OK! Avg: 21.04 MB/s
+	Min: 17.65 MB/s, Max: 21.94 MB/s, 48 samples
+Creating file 10.h2w ... OK! Avg: 21.01 MB/s
+	Min: 17.26 MB/s, Max: 21.86 MB/s, 48 samples
+Creating file 11.h2w ... OK! Avg: 20.92 MB/s
+	Min: 18.53 MB/s, Max: 22.01 MB/s, 48 samples
+Creating file 12.h2w ... OK! Avg: 21.03 MB/s
+	Min: 17.86 MB/s, Max: 21.99 MB/s, 48 samples
+Creating file 13.h2w ... OK! Avg: 21.11 MB/s
+	Min: 17.40 MB/s, Max: 22.55 MB/s, 47 samples
+Creating file 14.h2w ... OK! Avg: 20.63 MB/s
+	Min: 17.61 MB/s, Max: 22.32 MB/s, 48 samples
+Creating file 15.h2w ... OK! Avg: 20.42 MB/s
+	Min: 17.15 MB/s, Max: 21.79 MB/s, 49 samples
+Creating file 16.h2w ... OK! Avg: 20.99 MB/s
+	Min: 17.73 MB/s, Max: 21.93 MB/s, 48 samples
+Creating file 17.h2w ... OK! Avg: 20.92 MB/s
+	Min: 16.99 MB/s, Max: 21.80 MB/s, 48 samples
+Creating file 18.h2w ... OK! Avg: 20.94 MB/s
+	Min: 17.94 MB/s, Max: 25.55 MB/s, 48 samples
+Creating file 19.h2w ... OK! Avg: 21.08 MB/s
+	Min: 18.61 MB/s, Max: 22.21 MB/s, 48 samples
+Creating file 20.h2w ... OK! Avg: 21.04 MB/s
+	Min: 17.92 MB/s, Max: 22.03 MB/s, 48 samples
+Creating file 21.h2w ... OK! Avg: 21.16 MB/s
+	Min: 18.60 MB/s, Max: 30.79 MB/s, 48 samples
+Creating file 22.h2w ... OK! Avg: 20.89 MB/s
+	Min: 17.42 MB/s, Max: 22.18 MB/s, 48 samples
+Creating file 23.h2w ... OK! Avg: 20.91 MB/s
+	Min: 17.45 MB/s, Max: 22.09 MB/s, 49 samples
+Creating file 24.h2w ... OK! Avg: 21.01 MB/s
+	Min: 17.57 MB/s, Max: 21.96 MB/s, 48 samples
+Creating file 25.h2w ... OK! Avg: 17.98 MB/s
+	Min: 4.30 MB/s, Max: 23.94 MB/s, 49 samples
+Creating file 26.h2w ... OK! Avg: 18.05 MB/s
+	Min: 3.66 MB/s, Max: 21.99 MB/s, 49 samples
+Creating file 27.h2w ... OK! Avg: 20.99 MB/s
+	Min: 17.07 MB/s, Max: 23.45 MB/s, 48 samples
+Creating file 28.h2w ... OK! Avg: 18.05 MB/s
+	Min: 4.42 MB/s, Max: 23.44 MB/s, 49 samples
+Creating file 29.h2w ... OK! Avg: 18.57 MB/s
+	Min: 4.31 MB/s, Max: 23.77 MB/s, 48 samples
+Creating file 30.h2w ... OK! Avg: 20.58 MB/s
+	Min: 17.07 MB/s, Max: 22.31 MB/s, 35 samples
+Free space: 5.81 MB
+Average sequential write speed: 20.40 MB/s (62277472 sectors / 24'50")
+== Overwriting the free space f3write left
+wipe:    0 KB left unwritten after the fill
+== f3read /Volumes/PIWIPE  (the health test: ~20-30 min)
+F3 read 10.0
+Copyright (C) 2010 Digirati Internet LTDA.
+This is free software; see the source for copying conditions.
+
+                  SECTORS      ok/corrupted/changed/overwritten
+Validating file 1.h2w ... 2097152/        0/      0/      0 Avg: 34.60 MB/s
+	Min: 28.60 MB/s, Max: 976.56 MB/s, 25 samples
+Validating file 2.h2w ... 2097152/        0/      0/      0 Avg: 28.92 MB/s
+	Min: 28.15 MB/s, Max: 29.46 MB/s, 23 samples
+Validating file 3.h2w ... 2097152/        0/      0/      0 Avg: 28.67 MB/s
+	Min: 25.49 MB/s, Max: 38.40 MB/s, 35 samples
+Validating file 4.h2w ... 2097152/        0/      0/      0 Avg: 28.80 MB/s
+	Min: 27.51 MB/s, Max: 29.61 MB/s, 35 samples
+Validating file 5.h2w ... 2097152/        0/      0/      0 Avg: 28.87 MB/s
+	Min: 28.32 MB/s, Max: 39.80 MB/s, 35 samples
+Validating file 6.h2w ... 2097152/        0/      0/      0 Avg: 29.27 MB/s
+	Min: 28.33 MB/s, Max: 39.73 MB/s, 35 samples
+Validating file 7.h2w ... 2097152/        0/      0/      0 Avg: 29.15 MB/s
+	Min: 28.16 MB/s, Max: 39.41 MB/s, 35 samples
+Validating file 8.h2w ... 2097152/        0/      0/      0 Avg: 28.87 MB/s
+	Min: 27.95 MB/s, Max: 39.54 MB/s, 35 samples
+Validating file 9.h2w ... 2097152/        0/      0/      0 Avg: 28.47 MB/s
+	Min: 27.14 MB/s, Max: 39.21 MB/s, 35 samples
+Validating file 10.h2w ... 2097152/        0/      0/      0 Avg: 28.51 MB/s
+	Min: 27.49 MB/s, Max: 38.78 MB/s, 36 samples
+Validating file 11.h2w ... 2097152/        0/      0/      0 Avg: 29.01 MB/s
+	Min: 27.68 MB/s, Max: 40.12 MB/s, 35 samples
+Validating file 12.h2w ... 2097152/        0/      0/      0 Avg: 29.92 MB/s
+	Min: 29.07 MB/s, Max: 39.97 MB/s, 34 samples
+Validating file 13.h2w ... 2097152/        0/      0/      0 Avg: 29.23 MB/s
+	Min: 28.31 MB/s, Max: 39.16 MB/s, 35 samples
+Validating file 14.h2w ... 2097152/        0/      0/      0 Avg: 28.97 MB/s
+	Min: 28.16 MB/s, Max: 38.49 MB/s, 35 samples
+Validating file 15.h2w ... 2097152/        0/      0/      0 Avg: 29.06 MB/s
+	Min: 28.45 MB/s, Max: 40.43 MB/s, 35 samples
+Validating file 16.h2w ... 2097152/        0/      0/      0 Avg: 29.30 MB/s
+	Min: 28.72 MB/s, Max: 40.00 MB/s, 35 samples
+Validating file 17.h2w ... 2097152/        0/      0/      0 Avg: 29.05 MB/s
+	Min: 28.59 MB/s, Max: 39.91 MB/s, 35 samples
+Validating file 18.h2w ... 2097152/        0/      0/      0 Avg: 29.21 MB/s
+	Min: 27.74 MB/s, Max: 40.30 MB/s, 35 samples
+Validating file 19.h2w ... 2097152/        0/      0/      0 Avg: 28.93 MB/s
+	Min: 28.17 MB/s, Max: 40.45 MB/s, 35 samples
+Validating file 20.h2w ... 2097152/        0/      0/      0 Avg: 28.86 MB/s
+	Min: 28.39 MB/s, Max: 39.36 MB/s, 35 samples
+Validating file 21.h2w ... 2097152/        0/      0/      0 Avg: 28.68 MB/s
+	Min: 22.56 MB/s, Max: 33.31 MB/s, 35 samples
+Validating file 22.h2w ... 2097152/        0/      0/      0 Avg: 29.17 MB/s
+	Min: 28.49 MB/s, Max: 40.65 MB/s, 35 samples
+Validating file 23.h2w ... 2097152/        0/      0/      0 Avg: 28.97 MB/s
+	Min: 28.35 MB/s, Max: 39.67 MB/s, 35 samples
+Validating file 24.h2w ... 2097152/        0/      0/      0 Avg: 29.15 MB/s
+	Min: 28.60 MB/s, Max: 40.14 MB/s, 35 samples
+Validating file 25.h2w ... 2097152/        0/      0/      0 Avg: 29.25 MB/s
+	Min: 28.54 MB/s, Max: 40.35 MB/s, 35 samples
+Validating file 26.h2w ... 2097152/        0/      0/      0 Avg: 28.84 MB/s
+	Min: 27.92 MB/s, Max: 39.88 MB/s, 35 samples
+Validating file 27.h2w ... 2097152/        0/      0/      0 Avg: 28.69 MB/s
+	Min: 27.30 MB/s, Max: 39.81 MB/s, 35 samples
+Validating file 28.h2w ... 2097152/        0/      0/      0 Avg: 28.92 MB/s
+	Min: 28.29 MB/s, Max: 39.66 MB/s, 35 samples
+Validating file 29.h2w ... 2097152/        0/      0/      0 Avg: 28.78 MB/s
+	Min: 28.22 MB/s, Max: 40.31 MB/s, 35 samples
+Validating file 30.h2w ... 1460064/        0/      0/      0 Avg: 29.28 MB/s
+	Min: 28.59 MB/s, Max: 39.89 MB/s, 24 samples
+
+  Data OK: 29.70 GB (62277472 sectors)
+Data LOST: 0.00 Bytes (0 sectors)
+	       Corrupted: 0.00 Bytes (0 sectors)
+	Slightly changed: 0.00 Bytes (0 sectors)
+	     Overwritten: 0.00 Bytes (0 sectors)
+Average sequential read speed: 29.14 MB/s (62277472 sectors / 17'23")
+
+RESULT: PASS (0 sectors lost, 99% of the card verified)
+Could not eject /dev/disk4: macOS is still using the PIWIPE volume. This does NOT affect the result below.
+Eject it before removing the card: Finder sidebar, eject button next to PIWIPE, or run: diskutil eject disk4
+
+Log: evidence/sd-maker-pi4-20261217-180202.log
+PASS: label the card 'maker-pi4 2026-12-17'. Leave it as is: Imager overwrites it at Step 6.
