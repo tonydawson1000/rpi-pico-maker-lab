@@ -1,0 +1,8 @@
+# Ruff settings for the MicroPython (Pico) and Python (Pi 4) code.
+# The 2023 originals stay as written.
+extend-exclude = ["archive"]
+line-length = 100
+
+[lint]
+# pycodestyle, pyflakes, isort, bugbear, pyupgrade
+select = ["E", "F", "I", "B", "UP"]
