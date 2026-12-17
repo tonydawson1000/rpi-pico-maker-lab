@@ -1,0 +1,47 @@
+#cloud-config
+# maker-pi4 first-boot identity. Captured from Raspberry Pi Imager 2 (2026-12-17) and templated:
+# every private value is a ${PLACEHOLDER}. Render with ../render-cloud-init.sh, never commit the output.
+manage_resolv_conf: false
+
+hostname: "${PI_HOSTNAME}"
+manage_etc_hosts: true
+packages:
+- avahi-daemon
+apt:
+  preserve_sources_list: true
+  conf: |
+    Acquire {
+      Check-Date "false";
+    };
+timezone: "Europe/London"
+keyboard:
+  model: pc105
+  layout: "gb"
+user:
+  name: "${PI_USER}"
+  shell: /bin/bash
+  lock_passwd: false
+  # Console/sudo password hash only: SSH password login is off (ssh_pwauth: false).
+  passwd: "${PI_PASSWORD_HASH}"
+  ssh_authorized_keys:
+    - "${PI_SSH_PUBKEY}"
+  sudo: null
+ssh_pwauth: false
+runcmd:
+  - [ systemctl, enable, --now, ssh ]
+  # Raspberry Pi Connect: sign in with a one-time auth key from connect.raspberrypi.com.
+  - [ sh, -c, "install -o '${PI_USER}' -m 700 -d '/home/${PI_USER}/.config/com.raspberrypi.connect'" ]
+  - [ sh, -c, "printf '%s\n' '${PI_CONNECT_AUTH_KEY}' > '/home/${PI_USER}/.config/com.raspberrypi.connect/auth.key' && chown '${PI_USER}:${PI_USER}' '/home/${PI_USER}/.config/com.raspberrypi.connect/auth.key' && chmod 600 '/home/${PI_USER}/.config/com.raspberrypi.connect/auth.key'" ]
+  - [ sh, -c, "install -o '${PI_USER}' -m 700 -d '/home/${PI_USER}/.config/systemd/user/default.target.wants' '/home/${PI_USER}/.config/systemd/user/rpi-connect.service.wants'" ]
+  - [ sh, -c, "UNIT_SRC=/usr/lib/systemd/user/rpi-connect.service; [ -f $UNIT_SRC ] || UNIT_SRC=/lib/systemd/user/rpi-connect.service; ln -sf $UNIT_SRC '/home/${PI_USER}/.config/systemd/user/default.target.wants/rpi-connect.service'" ]
+  - [ sh, -c, "UNIT_SRC=/usr/lib/systemd/user/rpi-connect-signin.path; [ -f $UNIT_SRC ] || UNIT_SRC=/lib/systemd/user/rpi-connect-signin.path; ln -sf $UNIT_SRC '/home/${PI_USER}/.config/systemd/user/rpi-connect.service.wants/rpi-connect-signin.path'" ]
+  - [ sh, -c, "UNIT_SRC=/usr/lib/systemd/user/rpi-connect-wayvnc.service; [ -f $UNIT_SRC ] || UNIT_SRC=/lib/systemd/user/rpi-connect-wayvnc.service; ln -sf $UNIT_SRC '/home/${PI_USER}/.config/systemd/user/rpi-connect.service.wants/rpi-connect-wayvnc.service'" ]
+  - [ sh, -c, "chown -R '${PI_USER}:${PI_USER}' '/home/${PI_USER}/.config/systemd'" ]
+  - [ sh, -c, "install -d -m 0755 /var/lib/systemd/linger" ]
+  - [ sh, -c, "install -m 0644 /dev/null '/var/lib/systemd/linger/${PI_USER}'" ]
+  - [ sh, -c, "loginctl enable-linger '${PI_USER}' 2>/dev/null || true" ]
+  - [ sleep, "2" ]
+  - [ sh, -c, "systemctl --quiet --user --machine='${PI_USER}@.host' daemon-reload || true" ]
+  - [ sh, -c, "systemctl --quiet --user --machine='${PI_USER}@.host' start rpi-connect.service || true" ]
+  - [ sh, -c, "systemctl --quiet --user --machine='${PI_USER}@.host' start rpi-connect-signin.path || true" ]
+  - [ sh, -c, "systemctl --quiet --user --machine='${PI_USER}@.host' start rpi-connect-wayvnc.service || true" ]
