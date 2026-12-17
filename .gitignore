@@ -177,3 +177,7 @@ secrets.py
 # Evidence logs (e.g. SD card wipe/health tests) ARE committed: undo the
 # Python template's *.log rule above for this folder only.
 !evidence/*.log
+
+# Rendered cloud-init (holds secrets): only the .template files are committed
+pi/**/user-data
+pi/**/network-config

@@ -1,0 +1,16 @@
+# maker-pi4 first-boot network: Wi-Fi on the IoT network (SSID and passphrase are private).
+network:
+  version: 2
+  ethernets:
+    eth0:
+      dhcp4: true
+      dhcp6: true
+      optional: true
+  wifis:
+    wlan0:
+      dhcp4: true
+      regulatory-domain: "GB"
+      access-points:
+        "${PI_WIFI_SSID}":
+          password: "${PI_WIFI_PASSWORD}"
+      optional: true
